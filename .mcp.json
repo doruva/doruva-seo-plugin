@@ -2,7 +2,7 @@
   "mcpServers": {
     "doruva-seo": {
       "type": "http",
-      "url": "https://mcp.doruva.com/mcp"
+      "url": "https://mcp.doruva.com/seo"
     }
   }
 }

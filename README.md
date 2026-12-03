@@ -6,7 +6,7 @@ Made by [Doruva](https://doruva.com). Free and open source (GPL-2.0-or-later).
 
 ## What's inside
 
-**Connector: Doruva SEO**, Doruva's hosted MCP server at `https://mcp.doruva.com/mcp` ([source](https://github.com/doruva/doruva-seo-mcp)), with seven read-only tools:
+**Connector: Doruva SEO**, Doruva's hosted MCP server at `https://mcp.doruva.com/seo` ([source](https://github.com/doruva/doruva-seo-mcp)), with seven read-only tools:
 
 | Tool | What it does |
 | --- | --- |

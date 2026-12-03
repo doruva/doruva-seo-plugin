@@ -10,7 +10,7 @@ Audit a site with the `doruva-seo` MCP tools, then report what to fix, most impo
 ## Inputs
 
 - A domain or start URL. If the user gives a bare domain, use `https://` and the domain.
-- Optional: how many pages to crawl. Default to 50; go up to 200 only if the user asks for a deeper crawl. The crawler is capped at 500.
+- Optional: how many pages to crawl. Default to 50; the hosted server crawls up to 100 pages per call.
 
 ## Steps
 
@@ -20,7 +20,6 @@ Audit a site with the `doruva-seo` MCP tools, then report what to fix, most impo
 4. **Crawl.** Call `crawl_site` with the start URL and `max_pages`. Collect broken internal links (with the pages that link to them), redirect chains, duplicate titles and descriptions, missing titles, descriptions and H1s, noindex pages, canonical mismatches, thin pages, orphan candidates (sitemap URLs that no crawled page links to) and indexable pages missing from the sitemap. If the crawl stopped at its page or time limit, say that orphan candidates may simply be outside the crawled area.
 5. **Key templates.** Call `audit_page` on the home page and on one page of each main template you saw in the crawl (for example a category, a product or an article). Do not audit every page.
 6. **Speed.** Call `pagespeed` for the home page with `strategy` set to `mobile`. If the quota is exhausted, say so and continue without it.
-7. **Search Console (optional).** If `gsc_list_sites` shows the site is configured, call `gsc_sitemaps` and inspect two or three important URLs with `gsc_inspect_url`. If it is not configured, skip this step and mention that connecting Search Console adds index coverage data.
 
 ## Report
 
@@ -34,9 +33,10 @@ Then list issues in three groups:
 
 For each issue give: what is wrong, which URLs (show up to five and say how many more), why it matters in one sentence, and the concrete fix. Quote numbers from the tool output; do not estimate.
 
-End with what you did not check (for example pages beyond the crawl limit, or Search Console when it is not connected).
+End with what you did not check, for example pages beyond the crawl limit, and Search Console data, which this plugin does not access.
 
 ## Notes
 
-- Tools only read public pages. Requests to private and local addresses are blocked unless the user enabled that option in the plugin settings.
+- The tools run on Doruva's hosted server and only read public pages; private and local addresses are refused.
+- The hosted server has fair-use limits. If a call is rate limited, tell the user and wait or reduce the crawl size instead of retrying in a loop.
 - Keep crawls polite: do not raise `max_pages` above what the user asked for.

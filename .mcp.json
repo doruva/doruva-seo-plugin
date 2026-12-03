@@ -1,15 +1,8 @@
 {
   "mcpServers": {
     "doruva-seo": {
-      "command": "uvx",
-      "args": [
-        "doruva-seo-mcp==1.0.0"
-      ],
-      "env": {
-        "PAGESPEED_API_KEY": "${user_config.pagespeed_api_key}",
-        "DORUVA_GSC_CREDENTIALS": "${user_config.gsc_credentials}",
-        "DORUVA_SEO_ALLOW_PRIVATE": "${user_config.allow_private}"
-      }
+      "type": "http",
+      "url": "https://mcp.doruva.com/mcp"
     }
   }
 }

@@ -12,6 +12,8 @@
   "repository": "https://github.com/doruva/doruva-seo-plugin",
   "license": "GPL-2.0-or-later",
   "privacyPolicyUrl": "https://github.com/doruva/doruva-seo-mcp/blob/main/PRIVACY.md#hosted-server",
+  "documentationUrl": "https://github.com/doruva/doruva-seo-plugin#readme",
+  "supportUrl": "https://github.com/doruva/doruva-seo-mcp/issues",
   "keywords": [
     "seo",
     "technical-seo",

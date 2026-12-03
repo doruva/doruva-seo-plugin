@@ -1,0 +1,50 @@
+{
+  "name": "doruva-seo",
+  "displayName": "Doruva SEO",
+  "version": "1.0.0",
+  "description": "Technical SEO for Claude: page audits, site crawls, schema, robots.txt, sitemaps, redirects, PageSpeed and Google Search Console, with step-by-step audit skills.",
+  "author": {
+    "name": "Doruva",
+    "email": "bilgi@doruva.com",
+    "url": "https://doruva.com"
+  },
+  "homepage": "https://github.com/doruva/doruva-seo-plugin",
+  "repository": "https://github.com/doruva/doruva-seo-plugin",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "seo",
+    "technical-seo",
+    "pagespeed",
+    "core-web-vitals",
+    "search-console",
+    "schema",
+    "structured-data",
+    "sitemap",
+    "robots-txt",
+    "site-audit"
+  ],
+  "userConfig": {
+    "pagespeed_api_key": {
+      "type": "string",
+      "title": "PageSpeed Insights API key (optional)",
+      "description": "A Google API key raises the PageSpeed Insights quota. Leave empty to use the shared public quota.",
+      "sensitive": true,
+      "required": false,
+      "default": ""
+    },
+    "gsc_credentials": {
+      "type": "file",
+      "title": "Search Console service account key (optional)",
+      "description": "Path to a Google service account JSON key that has access to your Search Console properties. Needed only for the Search Console tools.",
+      "required": false,
+      "default": ""
+    },
+    "allow_private": {
+      "type": "boolean",
+      "title": "Allow local and private addresses",
+      "description": "Let the tools fetch localhost and private network addresses, for auditing local development sites.",
+      "required": false,
+      "default": false
+    }
+  }
+}
